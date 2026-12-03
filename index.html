@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hannah Daniel | Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+</head>
+
+<body class="bg-grid">
+    <!-- Toast Notification -->
+    <div id="toast" class="toast" role="status" aria-live="polite">
+        <span id="toast-message">Action completed!</span>
+    </div>
+
+    <!-- Sticky Header -->
+    <header class="site-header">
+        <div class="container nav-inner">
+            <a href="#about" class="brand">
+                <span class="brand-prompt">&gt;_</span>
+                <span>hannah.dev</span>
+            </a>
+
+            <nav class="nav-links" aria-label="Primary Navigation">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button type="button" id="theme-toggle" class="btn-outline-sm" aria-label="Toggle Light/Dark Mode">
+                    ☀️ Light
+                </button>
+                <button type="button" id="resume-btn" class="btn-outline-sm"> ⭳ Resume</button>
+                <button type="button" id="mobile-menu-btn" class="menu-toggle" aria-label="Toggle Menu"
+                    aria-expanded="false">
+                    ☰
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="mobile-menu">
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="about" class="section hero">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <div class="status-pill">
+                        <span class="status-dot"></span>
+                        <span>Open to 2027 SDE / Graduate Engineer</span>
+                    </div>
+
+                    <h1>HANNAH DANIEL</h1>
+                    <p class="hero-subtitle">Computer Science Engineer | Full-Stack &amp; AI Systems</p>
+                    <p class="hero-summary">
+                        Computer Science undergrad exploring full-stack development and AI workflows
+                        by building projects &amp learning.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn-primary">View Projects</a>
+                        <a href="#contact" class="btn-secondary">Connect With Me</a>
+                    </div>
+                </div>
+
+                <aside class="terminal-card" aria-label="Engineer Profile Snapshot">
+                    <div class="terminal-header">
+                        <div class="terminal-dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <span class="terminal-file">engineer_profile.json</span>
+                    </div>
+                    <pre class="terminal-body"><code>{
+  "role": "SDE / AI / Entry-level",
+  "location": "Bengaluru, IN / Remote",
+  "core_stack": ["FastAPI", "React", "PostgreSQL"],
+  "status": "Ready for Full-time roles 2027"
+}</code></pre>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section border-top">
+            <div class="container">
+                <div class="section-header-row">
+                    <div>
+                        <p class="section-kicker">01 / Selected Work</p>
+                        <h2>Featured Engineering Projects</h2>
+                    </div>
+
+                    <div class="filter-buttons" role="group" aria-label="Filter projects">
+                        <button type="button" class="filter-btn active" data-filter="all">All</button>
+                        <button type="button" class="filter-btn" data-filter="ai">AI</button>
+                        <button type="button" class="filter-btn" data-filter="fullstack">Full-Stack</button>
+                        <button type="button" class="filter-btn" data-filter="data">Data &amp; BI</button>
+                    </div>
+                </div>
+
+                <div class="project-grid">
+                    <article class="project-card glass-card" data-category="ai fullstack">
+                        <div class="card-top">
+                            <span class="card-badge">AI &amp; Full-Stack</span>
+                            <div class="card-links">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+                                <a href="#contact">Demo</a>
+                            </div>
+                        </div>
+                        <h3>TICKINS.SAGE</h3>
+                        <p class="card-role">AI Knowledge &amp; Investigation Platform</p>
+                        <p class="card-desc">
+                            Architected backend services and RAG retrieval pipelines paired with interactive graph
+                            exploration.
+                        </p>
+                        <div class="stack-pills">
+                            <span>FastAPI</span>
+                            <span>React</span>
+                            <span>RAG</span>
+                            <span>3D Graph</span>
+                        </div>
+                    </article>
+
+                    <article class="project-card glass-card" data-category="fullstack">
+                        <div class="card-top">
+                            <span class="card-badge">System Design</span>
+                            <div class="card-links">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+                                <a href="#contact">Demo</a>
+                            </div>
+                        </div>
+                        <h3>Guardian Vault</h3>
+                        <p class="card-role">Patient Digital Twin &amp; Privacy Architecture</p>
+                        <p class="card-desc">
+                            Designed smart consent flows, access controls, and timeline activity replay for clinical
+                            data.
+                        </p>
+                        <div class="stack-pills">
+                            <span>Architecture</span>
+                            <span>Smart Consent</span>
+                            <span>Timeline Replay</span>
+                        </div>
+                    </article>
+
+                    <article class="project-card glass-card" data-category="fullstack">
+                        <div class="card-top">
+                            <span class="card-badge">Full-Stack</span>
+                            <div class="card-links">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+                                <a href="#contact">Demo</a>
+                            </div>
+                        </div>
+                        <h3>Tickins (Vector &amp; Pulse)</h3>
+                        <p class="card-role">Dual-Mode Productivity &amp; Safety System</p>
+                        <p class="card-desc">
+                            Built dual-mode escalation logic combining focused productivity tracking with preventive
+                            safety alerts.
+                        </p>
+                        <div class="stack-pills">
+                            <span>Full-Stack</span>
+                            <span>Escalation Logic</span>
+                            <span>UI/UX</span>
+                        </div>
+                    </article>
+
+                    <article class="project-card glass-card" data-category="data">
+                        <div class="card-top">
+                            <span class="card-badge">Data &amp; BI</span>
+                            <div class="card-links">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+                                <a href="#contact">Report</a>
+                            </div>
+                        </div>
+                        <h3>QuickKart BI Analytics</h3>
+                        <p class="card-role">Hub Order &amp; Revenue Dashboard</p>
+                        <p class="card-desc">
+                            Analyzed 1,802 orders and ₹4,28,920 in revenue across Mumbai, Pune, and Delhi fulfillment
+                            hubs.
+                        </p>
+                        <div class="stack-pills">
+                            <span>Power BI</span>
+                            <span>Data Modeling</span>
+                            <span>Analytics</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section border-top">
+            <div class="container">
+                <p class="section-kicker">02 / Technical Stack</p>
+                <h2>Core Engineering Skills</h2>
+
+                <div class="skills-grid">
+                    <div class="glass-card skill-card">
+                        <h3>Full-Stack</h3>
+                        <div class="stack-pills">
+                            <span>React</span>
+                            <span>Tailwind CSS</span>
+                            <span>FastAPI</span>
+                            <span>PostgreSQL</span>
+                            <span>Prisma</span>
+                        </div>
+                    </div>
+
+                    <div class="glass-card skill-card">
+                        <h3>AI &amp; Data</h3>
+                        <div class="stack-pills">
+                            <span>RAG Pipelines</span>
+                            <span>NLP</span>
+                            <span>Embeddings</span>
+                            <span>CNN-LSTM</span>
+                            <span>Autoencoders</span>
+                            <span>Power BI</span>
+                        </div>
+                    </div>
+
+                    <div class="glass-card skill-card">
+                        <h3>Systems &amp; Hardware</h3>
+                        <div class="stack-pills">
+                            <span>Python</span>
+                            <span>C/C++</span>
+                            <span>JavaScript</span>
+                            <span>Git</span>
+                            <span>Arduino/IoT</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section border-top">
+            <div class="container">
+                <p class="section-kicker">03 / Recruiter Connect</p>
+                <h2>Let's Connect</h2>
+
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <div class="glass-card copy-card">
+                            <div>
+                                <p class="small-label">Direct Email</p>
+                                <p id="email-text" class="email-value">hannah.daniel5320@gmail.com</p>
+                            </div>
+                            <button type="button" id="copy-email-btn" class="btn-outline-sm">Copy</button>
+                        </div>
+
+                        <div class="social-links">
+                            <a href="https://www.linkedin.com/in/hannah-daniel-41a84b300" target="_blank"
+                                rel="noopener noreferrer" class="glass-card social-card">LinkedIn</a>
+                            <a href="https://github.com/hannah5320" target="_blank" rel="noopener noreferrer"
+                                class="glass-card social-card">GitHub</a>
+                            <a href="https://leetcode.com/u/Hannahcantcode/" target="_blank" rel="noopener noreferrer"
+                                class="glass-card social-card">LeetCode</a>
+                        </div>
+                    </div>
+
+                    <form id="contact-form" class="glass-card contact-form">
+                        <input type="text" name="name" placeholder="Your Name" required />
+                        <input type="email" name="email" placeholder="Your Email" required />
+                        <textarea name="message" rows="4" placeholder="Message..." required></textarea>
+                        <button type="submit" class="btn-primary">Send Message</button>
+                        <p id="form-status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
